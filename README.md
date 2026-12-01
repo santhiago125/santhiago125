@@ -11,6 +11,8 @@
 
 <h2> Participo do <a href="https://nite.tec.br/">Núcleo de Inovação e Tecnologia (NITE).</a> </h2>
 
+<h2> Além da tecnologia: nas horas vagas, gosto de desenhar, assistir anime, fazer canal do youtube.</h2>
+
   </summary>
   </ul>
 </div>
