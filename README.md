@@ -25,27 +25,3 @@
 
 <h2> Projetos que eu fiz</h2>
 
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <img src="" width="100%">
-      <br>
-      <b>Corrida de Led</b>
-    </td>
-    <td align="center" width="50%">
-      <img src="" width="100%">
-      <br>
-      <b>Beeblom</b>
-    </td>
-    <td align="center" width="50%">
-      <img src="" width="100%">
-      <br>
-      <b>Portfólio</b>
-    </td>
-    <td align="center" width="50%">
-      <img src="" width="100%">
-      <br>
-      <b>Amparo</b>
-    </td>
-  </tr>
-</table>
