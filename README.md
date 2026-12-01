@@ -17,7 +17,12 @@
   </ul>
 </div>
 
-<h2> Linguagens de programação </h2>
+<h2> Linguagens e Tecnologias que utilizo </h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,html,css,mysql,figma&theme=dark" />
+</p>
 
 <h2> Projetos que eu fiz</h2>
+
 
