@@ -5,7 +5,7 @@
 
 <h2>Olá, meu nome é Santhiago Santos. Sou apaixonado por tecnologia e desenvolvo sistemas IoT e sites, com o objetivo de unir essas duas áreas para ampliar as possibilidades dos meus projetos. </h2>
 
-<h2>Atualmente, curso Ciência da Computação na UNIJORGE.</h2>
+<h2>Atualmente, curso <a href="https://www.unijorge.edu.br/">Ciência da Computação</a> na UNIJORGE.</h2> 
 
 <h2>Sou formado no curso de <a href="https://www.escolasesiba.com.br/">Informática para Internet</a> pelo SESI/SENAI. </h2> 
 
