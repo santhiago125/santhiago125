@@ -7,10 +7,11 @@
 
 <h2>Atualmente, curso Ciência da Computação na UNIJORGE.</h2>
 
-<h2>Sou formado no curso de Informática para Internet pelo SESI/SENAI.</h2>
+<h2>Sou formado no curso de <a href="https://www.escolasesiba.com.br/">Informática para Internet</a> pelo SESI/SENAI. </h2> 
 
-<h2> Participo do Núcleo de Inovação e Tecnologia (NITE).</h2>
-    </summary>
+<h2> Participo do <a href="https://nite.tec.br/">Núcleo de Inovação e Tecnologia (NITE).</a> </h2>
+
+  </summary>
   </ul>
 </div>
 
